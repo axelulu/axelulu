@@ -6,9 +6,9 @@ Full-stack developer and open-source enthusiast. These days I build AI video and
 
 - [Muse Video 2 prompts](https://github.com/axelulu/muse-video-2-prompts): free, copy-ready prompts for Meta's Muse Video 2, with dialogue, sound and seven tested clips.
 
-### This year
+### Top languages
 
-<img align="" height="137px" src="https://github-readme-stats.vercel.app/api?username=axelulu&hide_title=true&hide_border=true&show_icons=true&include_all_commits=true&line_height=21&bg_color=0,EC6C6C,FFD479,FFFC79,73FA79&theme=graywhite&locale=en" /><img align="" height="137px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=axelulu&hide_title=true&hide_border=true&layout=compact&bg_color=0,73FA79,73FDFF,D783FF&theme=graywhite&locale=en" />
+<img align="" height="137px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=axelulu&hide_title=true&hide_border=true&layout=compact&bg_color=0,73FA79,73FDFF,D783FF&theme=graywhite&locale=en" />
 
 ### Tech stack
 
